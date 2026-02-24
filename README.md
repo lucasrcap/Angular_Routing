@@ -1,0 +1,1 @@
+Projeto em Angular que mostra uma lista de tarefas, utilizada como exemplo para aprofundar o conhecimento a respeito de Serviços. Projeto criado como base a partir do curso de Angular da [Udemy](https://www.udemy.com/course/the-complete-guide-to-angular-2/)
